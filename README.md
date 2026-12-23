@@ -1,3 +1,7 @@
+# Scenario
+If you want to use ESP32 series and extend more UARTs to communicate with other devices, like GPS, Uart 4G module, other MCU/Devices with Uarts.
+You can use this sample to extend ESP32-S3 Uarts from local 2 Uarts to 2 local Uarts and 8 CH348 Uarts.
+
 # ESP32 CH348/CH9344 USB driver
 
 | Supported Targets | ESP32-P4 | ESP32-S2 | ESP32-S3 | ESP32-S31 | 
